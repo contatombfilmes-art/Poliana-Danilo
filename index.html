@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Poliana & Danilo Gibin | Nosso Álbum</title>
+  <title>Poliana & Danilo Gibin | Uma história, infinitas memórias</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Ballet&family=Playfair+Display:wght@400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ballet&display=swap" rel="stylesheet">
 
   <style>
     * {
@@ -18,299 +18,261 @@
 
     body {
       background: #f5f0e9;
-      color: #59483d;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 300;
+      color: #514238;
+      font-family: Georgia, serif;
+      text-align: center;
     }
 
     .container {
       width: 100%;
       max-width: 1050px;
       margin: auto;
-      padding: 65px 24px;
+      padding: 35px 20px;
     }
 
-    .cover {
-      text-align: center;
-      padding-bottom: 75px;
+    .date {
+      font-size: 11px;
+      letter-spacing: 4px;
+      margin-bottom: 25px;
+      color: #8b7767;
     }
 
     .names {
       font-family: 'Ballet', cursive;
-      font-size: 76px;
-      font-weight: 400;
-      color: #70594b;
+      font-size: 65px;
+      font-weight: normal;
       line-height: 1.2;
+      color: #806b5a;
     }
 
     .ampersand {
-      font-family: Georgia, serif;
-      font-size: 34px;
+      font-family: 'Times New Roman', serif;
+      font-size: 30px;
       font-style: italic;
-      font-weight: 300;
       vertical-align: middle;
     }
 
-    .date {
-      margin-top: 18px;
-      font-size: 11px;
-      letter-spacing: 4px;
+    .subtitle {
+      font-family: 'Ballet', cursive;
+      font-size: 43px;
+      font-weight: normal;
+      margin: 15px 0 30px;
+      color: #806b5a;
     }
 
-    .cover-photo {
+    .cover {
       width: 100%;
-      max-width: 720px;
-      height: 570px;
-      margin: 42px auto 0;
+      max-width: 650px;
+      margin: 0 auto 45px;
+    }
+
+    .cover img {
       display: block;
+      width: 100%;
+      max-height: 650px;
       object-fit: cover;
-      object-position: center;
+      border-radius: 3px;
     }
 
     .message {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 65px 15px;
-      text-align: center;
-      line-height: 2;
-      font-size: 14px;
+      max-width: 650px;
+      margin: 35px auto 65px;
+      font-size: 16px;
+      line-height: 1.9;
+      color: #746457;
     }
 
     .section-title {
       font-family: 'Ballet', cursive;
-      font-size: 60px;
-      font-weight: 400;
-      color: #70594b;
-      text-align: center;
-      margin-bottom: 35px;
+      font-size: 52px;
+      font-weight: normal;
+      color: #806b5a;
+      margin-bottom: 25px;
     }
 
     .gallery {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      width: 100%;
       max-width: 850px;
-      margin: 0 auto;
+      margin: 0 auto 75px;
     }
 
     .gallery img {
-      width: 100%;
-      height: 430px;
-      object-fit: cover;
       display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: 3px;
     }
 
-    .film {
-      padding-top: 95px;
-      text-align: center;
+    .film-section {
+      margin: 60px auto 75px;
     }
 
-    .film-text {
-      max-width: 650px;
-      margin: 0 auto 30px;
-      font-size: 14px;
-      line-height: 2;
+    .film-description {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #746457;
+      margin: 0 auto 25px;
     }
 
     .video-area {
       width: 100%;
-      max-width: 780px;
+      max-width: 360px;
+      aspect-ratio: 9 / 16;
       margin: 0 auto;
-      aspect-ratio: 16 / 9;
       background: #e8ded2;
+      overflow: hidden;
+      border-radius: 4px;
     }
 
     .video-area iframe {
       width: 100%;
       height: 100%;
       border: 0;
+      display: block;
     }
 
     .download {
       display: inline-block;
-      margin-top: 28px;
-      padding: 14px 35px;
-      border: 1px solid #8a7160;
-      color: #70594b;
+      margin-top: 25px;
+      padding: 13px 30px;
+      background: #806b5a;
+      color: #fff;
       text-decoration: none;
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 2px;
-      transition: 0.3s;
+      border-radius: 2px;
     }
 
     .download:hover {
-      background: #70594b;
-      color: white;
-    }
-
-    .closing {
-      text-align: center;
-      padding-top: 100px;
-    }
-
-    .closing p {
-      font-size: 12px;
-      letter-spacing: 2px;
-      margin-bottom: 12px;
+      background: #665344;
     }
 
     .signature {
       font-family: 'Ballet', cursive;
-      font-size: 65px;
-      color: #70594b;
+      font-size: 55px;
+      color: #806b5a;
+      margin-top: 65px;
     }
 
-    footer {
-      text-align: center;
-      padding: 45px 15px 25px;
-      font-size: 9px;
-      letter-spacing: 2px;
-      color: #9b897d;
+    .footer {
+      font-size: 10px;
+      letter-spacing: 3px;
+      color: #9b8878;
+      margin-top: 15px;
+      padding-bottom: 30px;
     }
 
     @media (max-width: 600px) {
       .container {
-        padding: 45px 17px;
+        padding: 25px 12px;
       }
 
       .names {
-        font-size: 48px;
+        font-size: 42px;
       }
 
       .ampersand {
-        font-size: 23px;
+        font-size: 22px;
       }
 
-      .date {
-        font-size: 9px;
-        letter-spacing: 3px;
-      }
-
-      .cover-photo {
-        height: 390px;
-        margin-top: 30px;
-      }
-
-      .message {
-        padding: 45px 8px;
-        font-size: 13px;
+      .subtitle {
+        font-size: 36px;
       }
 
       .section-title {
-        font-size: 43px;
-        margin-bottom: 25px;
+        font-size: 38px;
       }
 
       .gallery {
-        grid-template-columns: 1fr;
-        gap: 15px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
       }
 
       .gallery img {
-        height: auto;
-        max-height: 500px;
-        object-fit: contain;
+        aspect-ratio: 3 / 4;
       }
 
-      .film {
-        padding-top: 70px;
+      .video-area {
+        max-width: 300px;
       }
 
       .signature {
-        font-size: 48px;
+        font-size: 42px;
       }
 
-      .closing {
-        padding-top: 75px;
+      .message {
+        font-size: 14px;
       }
     }
   </style>
 </head>
 
 <body>
+
   <main class="container">
 
-    <section class="cover">
-      <h1 class="names">
-        Poliana <span class="ampersand">&</span> Danilo Gibin
-      </h1>
+    <p class="date">12 DE OUTUBRO DE 2026</p>
 
-      <p class="date">12 DE OUTUBRO DE 2026</p>
+    <h1 class="names">
+      Poliana <span class="ampersand">&</span> Danilo Gibin
+    </h1>
 
-      <img
-        class="cover-photo"
-        src="IMG_2380.PNG"
-        alt="Poliana e Danilo no dia do casamento"
-      >
-    </section>
+    <h2 class="subtitle">Uma história, infinitas memórias.</h2>
 
-    <section class="message">
-      <h2 class="section-title">Uma história, infinitas memórias.</h2>
+    <div class="cover">
+      <img src="IMG_2380.PNG" alt="Poliana e Danilo no dia do casamento">
+    </div>
 
+    <div class="message">
       <p>
-        Que a alegria desse dia continue viva em cada lembrança
-        e que vocês possam sentir tudo outra vez sempre que
-        assistirem a esse filme.
+        Existem momentos que merecem ser guardados para sempre.
+        Que estas imagens sejam lembranças de um dia especial,
+        de um amor celebrado e de uma história que continua sendo escrita.
       </p>
-    </section>
+    </div>
 
     <section>
       <h2 class="section-title">Algumas lembranças</h2>
 
       <div class="gallery">
-        <img
-          src="IMG_2382%20(1).PNG"
-          alt="Poliana e Danilo sorrindo"
-        >
-
-        <img
-          src="IMG_2383.PNG"
-          alt="Momento da cerimônia de casamento"
-        >
-
-        <img
-          src="IMG_2384.PNG"
-          alt="Retrato em preto e branco do casal"
-        >
+        <img src="IMG_2382 (1).PNG" alt="Poliana e Danilo sorrindo">
+        <img src="IMG_2383.PNG" alt="Momento da cerimônia">
+        <img src="IMG_2384.PNG" alt="Retrato dos noivos">
       </div>
     </section>
 
-    <section class="film">
+    <section class="film-section">
       <h2 class="section-title">O filme de vocês</h2>
 
-      <p class="film-text">
-        Um dia especial merece ser revivido muitas e muitas vezes.
-        Assistam, recordem e guardem cada detalhe desse momento.
+      <p class="film-description">
+        Um pouquinho desse dia para assistir e reviver sempre.
       </p>
 
       <div class="video-area">
         <iframe
           src="https://drive.google.com/file/d/16QyMFmI6Cnlszjw0Ur1I9WRpIIwIROU_/preview"
           allow="autoplay"
-          allowfullscreen
-          title="Filme do casamento de Poliana e Danilo"
-        ></iframe>
+          allowfullscreen>
+        </iframe>
       </div>
 
       <a
         class="download"
         href="https://drive.google.com/uc?export=download&id=16QyMFmI6Cnlszjw0Ur1I9WRpIIwIROU_"
-        target="_blank"
-        rel="noopener"
-      >
+        target="_blank">
         BAIXAR AQUI
       </a>
     </section>
 
-    <section class="closing">
-      <p>COM CARINHO,</p>
-      <div class="signature">Para sempre.</div>
-    </section>
+    <div class="signature">Com carinho,</div>
+
+    <p class="footer">POLIANA & DANILO GIBIN</p>
 
   </main>
 
-  <footer>
-    POLIANA & DANILO GIBIN · 2026
-  </footer>
 </body>
 </html>
